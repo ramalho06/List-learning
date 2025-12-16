@@ -87,14 +87,5 @@ dados=[no1,no2,no3,no4,no5]
 for item in dados:
     bi_list.add_node(item)
 
-bi_list.remove(target=20)
+bi_list.update(target=10, new_data="epstein")
 bi_list.visual()
-    
-
-
-
-
-    
-
-    
-        
