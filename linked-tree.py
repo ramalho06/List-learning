@@ -4,7 +4,7 @@ class Node:
         self.data=data
         self.next=next
         
-class linked_list:
+class LinkedList:
     
     def __init__(self):
         self.f_node=None
@@ -39,16 +39,7 @@ class linked_list:
                 
             return visited
         
-    def update(self,target,new_data):
-        actual_node=self.f_node
-        while actual_node is not None:
-            if actual_node.id==target:
-                actual_node.data=new_data
-                print(f"ID({target}) Atualizado!")
-                return 1
-            actual_node=actual_node.next
-        print(f"ID({target}) não encontrado")
-        return -1
+    
     
     def remove(self,target):
         previus_node=None
@@ -73,8 +64,7 @@ class linked_list:
             self.l_node=None
         elif found_node==self.f_node:
             self.f_node=self.f_node.next
-            
-        
+
         else:
             #Ultimo Nó
             if found_node==self.l_node:
@@ -92,7 +82,7 @@ no2=Node(id=20,data="Ana")
 # noTeste=Node(id=271,data="Gustavo")
 # dados=[no1,no2,no3,no4,noTeste]
 dados=[no1,no2]
-lista=linked_list()
+lista=LinkedList()
 for item in dados:
     lista.add_node(item)
     
@@ -100,8 +90,3 @@ print(lista.visual())
 lista.remove(10)
 lista.remove(20)
 print(lista.visual())
-
-
-
-
-
