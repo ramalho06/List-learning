@@ -39,8 +39,6 @@ class LinkedList:
                 
             return visited
         
-    
-    
     def remove(self,target):
         previus_node=None
         current_node=self.f_node
