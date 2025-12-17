@@ -65,16 +65,16 @@ class BinaryTree:
         p_nodes=[]
         datas=[]
         actual_node=self.root
+        
         while actual_node is not None or len(p_nodes)>0:
             if actual_node==None:
                 actual_node=p_nodes.pop()
                 datas.append(actual_node.data)
                 actual_node=actual_node.right
-        
             else:
                 p_nodes.append(actual_node)
                 actual_node=actual_node.left
-                
+        
         return datas
     
     
@@ -87,6 +87,6 @@ arvore=BinaryTree()
 for item in nos:
     arvore.insert_node(dados=item)
     
-
+print(arvore.in_order())
 
 
