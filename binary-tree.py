@@ -13,11 +13,14 @@ class BinaryTree:
         self.len=0
         self.root=None
         
-    def insert_node(self,node):
+    def insert_node(self,dados):
+        
+        node=Node(id=dados["id"],data=dados["data"])
 
         if self.len==0:
             self.root=node
             self.len+=1
+            return True
         else:
             actual_node=self.root
             
@@ -66,16 +69,24 @@ class BinaryTree:
             if actual_node==None:
                 actual_node=p_nodes.pop()
                 datas.append(actual_node.data)
-                if actual_node.right!=None:
-                    actual_node=actual_node.right
-                    datas.append(actual_node.data)
+                actual_node=actual_node.right
+        
             else:
                 p_nodes.append(actual_node)
                 actual_node=actual_node.left
+                
         return datas
     
     
 
+nomes = ["davi", "ana", "bruno", "caio", "elena", "fabio", "gisele", "heitor", "iris", "joao", "karla"]
+nos = [{"id": i, "data": nome} for i, nome in enumerate(nomes, start=10)]
+shuffle(nos)
+arvore=BinaryTree()
+
+for item in nos:
+    arvore.insert_node(dados=item)
+    
 
 
 
