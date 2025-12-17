@@ -1,9 +1,6 @@
-arr=[1,2,3,4,5]
-lista=[]
-for itens in arr:
-    lista.append(itens)
-    
-print(lista)
+from random import shuffle
 
-lista.pop()
+
+lista=[1,2,3,4,5]
+shuffle(lista)
 print(lista)
